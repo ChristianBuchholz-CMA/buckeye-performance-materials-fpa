@@ -74,7 +74,7 @@ The dashboard incorporates financial measures including:
 - EBITDA Margin %
 - Net Income
 - Revenue Growth %
-- Forecast Scenario
+- Forecast Scenario Analysis
 
 ## Reporting Period & Assumptions
 
