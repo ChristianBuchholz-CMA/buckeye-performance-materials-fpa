@@ -75,3 +75,36 @@ The dashboard incorporates financial measures including:
 - Net Income
 - Revenue Growth %
 - Forecast Scenario
+
+## Reporting Period & Assumptions
+
+The financial model includes historical and planning data spanning 2025–2027.
+
+The FY2026 executive reporting view reflects actual results through October 2026, with November and December represented by forecast and budget information where applicable.
+
+All company information and financial datasets are fictional and were developed for portfolio and demonstration purposes.
+
+## Skills Demonstrated
+
+- Financial planning and analysis
+- Financial statement reporting
+- Budget versus actual analysis
+- Forecasting and scenario planning
+- Profitability analysis
+- Manufacturing financial analytics
+- Data modeling and dimensional architecture
+- Power Query transformations
+- DAX measure development
+- Executive dashboard design
+
+## Project Deliverables
+
+- Power BI dashboard (`.pbix`)
+- Excel financial source workbook
+- DAX measure documentation
+- Six dashboard screenshots
+- Project documentation
+
+---
+
+**Project 01: Buckeye Performance Materials – Executive FP&A Dashboard**
