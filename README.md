@@ -67,7 +67,6 @@ Additional supporting tables provide pricing, standard costs, production standar
 
 ## Repository Structure
 
-- `Data/` — Source dataset documentation
 - `Excel-Workbooks/` — Financial source workbook
 - `Power-BI/` — Power BI dashboard file
 - `DAX-Measures/` — DAX measure documentation
